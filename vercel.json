@@ -1,0 +1,32 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "flagquiz.disco.games"
+        }
+      ],
+      "destination": "https://www.disco.games/play/flag-quiz",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "flagquiz.disco.games"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    }
+  ]
+}
