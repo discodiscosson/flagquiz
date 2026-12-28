@@ -8,8 +8,19 @@
           "value": "flagquiz.disco.games"
         }
       ],
-      "destination": "https://www.disco.games/play/flag-quiz",
-      "permanent": false
+      "destination": "https://www.disco.games/flags",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "flagquiz.disco.games"
+        }
+      ],
+      "destination": "https://www.disco.games/flags",
+      "permanent": true
     }
   ],
   "headers": [
